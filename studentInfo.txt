@@ -1,0 +1,24 @@
+
+---------------- Eram Information----------------
+Student Name : Eram
+Math : 22.0
+English : 44.0
+Science : 55.0
+Average : 39.6
+Letter Grade : F
+
+---------------- Maxi Information----------------
+Student Name : Maxi
+Math : 33.0
+English : 44.0
+Science : 55.0
+Average : 44.0
+Letter Grade : F
+
+---------------- Minima Information----------------
+Student Name : Minima
+Math : 55.0
+English : 66.0
+Science : 77.0
+Average : 66.0
+Letter Grade : D
